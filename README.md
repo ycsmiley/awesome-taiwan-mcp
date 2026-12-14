@@ -154,6 +154,8 @@
   *Weather, quakes, air quality and transport in one gateway; public demo at `https://opendata-mcp.dragonheartliu1440.workers.dev/mcp`.*
 - [funtuan/mcp-server-taiwan-gov-data](https://github.com/funtuan/mcp-server-taiwan-gov-data) ☁️ 🔓 — 搜尋政府資料開放平臺資料集（SSE 連線）。
   *Search data.gov.tw datasets; remote SSE `https://tw-gov-data-mcp.funtuan.workers.dev/sse`.*
+- [Gebo MCP](https://gebolab.com/) ☁️ 🔓 — 165 本繁體中文（台灣公版）書庫檢索、台北敦南誠品互動許願、盲盒拉霸機與機器優先檔案櫃；伺服器未開源，書庫與氣味資料集開源於 GitHub。揭露：作者本人
+  *165 Traditional Chinese (Taiwan public-domain) books search, Taipei Eslite Dunnan interactive wishes, slot blind box and machine-first data cabinet; remote `https://gebolab.com/mcp` (server closed-source; books & flavor datasets open on GitHub).*
 - [kewelin/taiwan-data-mcp](https://github.com/kewelin/taiwan-data-mcp) 🏠 🔓 — 查詢實價登錄、公司與 165 反詐騙資料，使用 `npx -y taiwan-data-mcp`。
   *Property transactions, company information and 165 anti-fraud data; run `npx -y taiwan-data-mcp`.*
 - [MackinHung/taiwan-mcp-platform](https://github.com/MackinHung/taiwan-mcp-platform) 🏠 — 39 個政府資料 MCP 伺服器的集合與市集。
