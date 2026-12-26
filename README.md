@@ -158,6 +158,8 @@
   *Property transactions, company information and 165 anti-fraud data; run `npx -y taiwan-data-mcp`.*
 - [MackinHung/taiwan-mcp-platform](https://github.com/MackinHung/taiwan-mcp-platform) 🏠 — 39 個政府資料 MCP 伺服器的集合與市集。
   *Marketplace of 39 Taiwan government-data MCP servers.*
+- [thorughbred78ai-svg/taiwan-gov-data-mcp](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) 🏠 — Rust stdio MCP 伺服器，31 個工具查台灣水位、停水停電、公車、自行車、山坡地、地下水與 NCDR、水利署、國土測繪中心、data.gov.tw 公開 API；多數免金鑰，CWA 與環境部工具需自備金鑰，唯讀優先、寫入需確認。揭露：作者本人
+  *Rust stdio MCP server with 31 tools for Taiwan water levels, utility outages, bus, bike, hillside and groundwater data plus NCDR, WRA IoW, NLSC and data.gov.tw APIs; mostly keyless, CWA/MOENV tools need your own key, read-only first.*
 
 ---
 
